@@ -1,0 +1,674 @@
+.legal-court-page {
+  width: min(100%, 1500px);
+  padding-top: clamp(28px, 5vw, 72px);
+}
+
+.courtroom-experience {
+  margin-block: clamp(1.5rem, 5vw, 3rem);
+}
+
+.courtroom-heading {
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.courtroom-story-card > .courtroom-message-box {
+  font-size: 0.78rem;
+  line-height: 1.25;
+}
+
+.courtroom-story-card:is([data-stage-card="2"], [data-stage-card="3"]) > .courtroom-message-box {
+  padding: 0.65rem 0.8rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.courtroom-heading h2 {
+  margin: 0;
+  font: 800 clamp(1.5rem, 3.4vw, 2.4rem)/1.08 Fraunces, Georgia, serif;
+}
+
+.courtroom-heading > p:last-child {
+  margin: 1em 0;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.courtroom-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.86fr) minmax(300px, 1fr);
+  align-items: stretch;
+  gap: clamp(10px, 1.4vw, 16px);
+}
+
+.courtroom-scene-wrap {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  min-width: 0;
+  min-height: 0;
+  padding: clamp(8px, 1vw, 12px);
+  border: 1px solid #c5d3e6;
+  border-radius: 18px;
+  background: #e6eef8;
+  box-shadow: 7px 7px 0 #c6d6ea;
+}
+
+.courtroom-scene-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  margin: 0 0 0.2rem;
+  color: var(--deep-blue);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+}
+
+.courtroom-scene {
+  flex: 1 1 0;
+  min-height: 0;
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  overflow: visible;
+  border-radius: 12px;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.courtroom-object-label {
+  fill: var(--deep-blue);
+  font: 700 16px Inter, sans-serif;
+}
+
+.courtroom-room-label {
+  fill: var(--deep-blue);
+  font: 500 17px Inter, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.courtroom-table-label {
+  fill: #fffaf0;
+  font: 700 14px Inter, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.courtroom-bench-label {
+  fill: #fffaf0;
+  font: 600 21px Inter, sans-serif;
+}
+
+.courtroom-small-label {
+  fill: var(--muted);
+  font: 700 10px Inter, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.courtroom-well-label {
+  fill: var(--blue);
+  font: 700 24px Inter, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.courtroom-marker {
+  cursor: pointer;
+  outline: none;
+}
+
+.courtroom-marker circle {
+  fill: transparent;
+  stroke: transparent;
+  stroke-width: 2;
+  pointer-events: all;
+}
+
+.courtroom-marker text {
+  display: none;
+}
+
+.courtroom-marker:focus-visible circle {
+  fill: #2458a333;
+  stroke: var(--blue);
+  stroke-width: 3;
+}
+
+.courtroom-attorney {
+  cursor: grab;
+  touch-action: none;
+  transform-box: view-box;
+  transition: transform 650ms cubic-bezier(.2, .75, .2, 1);
+}
+
+.courtroom-attorney.is-dragging {
+  cursor: grabbing;
+  transition: none;
+}
+
+.attorney-shadow {
+  fill: #132b50;
+  opacity: 0.2;
+}
+
+.attorney-figure {
+  transform-origin: 0 0;
+  animation: attorney-idle 2.4s ease-in-out infinite;
+}
+
+.attorney-avatar {
+  transform: scale(0.68);
+  transform-origin: 0 0;
+}
+
+.courtroom-attorney.is-dragging .attorney-figure {
+  animation-play-state: paused;
+}
+
+@keyframes attorney-idle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+.courtroom-drag-hint {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.7rem;
+  text-align: center;
+}
+
+.courtroom-story {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: clamp(10px, 1vw, 14px);
+  border: 1px solid #c5d3e6;
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: 7px 7px 0 #c6d6ea;
+}
+
+.courtroom-story-top .eyebrow {
+  margin: 0 0 0.7rem;
+}
+
+.courtroom-stage-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.courtroom-stage-controls button {
+  min-width: 0;
+  padding: 0.4rem 0.3rem;
+  border: 1px solid #b5ccea;
+  border-radius: 8px;
+  background: #edf4ff;
+  color: var(--deep-blue);
+  font: 700 0.76rem Inter, sans-serif;
+  cursor: pointer;
+}
+
+.courtroom-stage-controls button span {
+  display: block;
+  margin-bottom: 0.1rem;
+  color: #647a99;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+}
+
+.courtroom-stage-controls button:hover,
+.courtroom-stage-controls button:focus-visible,
+.courtroom-stage-controls button[aria-pressed="true"] {
+  border-color: var(--deep-blue);
+  background: var(--deep-blue);
+  color: #fff;
+}
+
+.courtroom-stage-controls button[aria-pressed="true"] span,
+.courtroom-stage-controls button:hover span,
+.courtroom-stage-controls button:focus-visible span {
+  color: #d3e5fc;
+}
+
+.courtroom-stage-controls button:focus-visible,
+.courtroom-story a:focus-visible {
+  outline: 3px solid #6b91c3;
+  outline-offset: 3px;
+}
+
+.courtroom-story-card {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  margin-top: 0.65rem;
+  animation: courtroom-card-in 280ms ease-out;
+}
+
+.courtroom-story-card[hidden] {
+  display: none;
+}
+
+@keyframes courtroom-card-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.courtroom-card-kicker {
+  margin: 0 0 0.25rem;
+  color: var(--blue);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.courtroom-story-card h3 {
+  margin: 0 0 0.35rem;
+  color: var(--ink);
+  font: 800 clamp(1.3rem, 2vw, 1.7rem)/1.08 Fraunces, Georgia, serif;
+}
+
+.courtroom-stage-lead {
+  margin: 0 0 0.4rem;
+  color: var(--deep-blue);
+  font: 800 clamp(1rem, 1.6vw, 1.2rem)/1.15 Fraunces, Georgia, serif;
+  font-style: italic;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+.courtroom-story-card > p:not(.courtroom-card-kicker) {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+
+.courtroom-message-box {
+  margin: 0.2rem 0 0 !important;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid #b5ccea;
+  border-radius: 10px;
+  background: #edf4ff;
+  color: var(--deep-blue) !important;
+  text-align: center;
+}
+
+.courtroom-message-box--client {
+  border-radius: 12px;
+  grid-area: message;
+  text-align: center;
+}
+
+.courtroom-award-note {
+  margin: 0.35rem 0 0 !important;
+  color: var(--deep-blue) !important;
+  font-size: 0.74rem !important;
+  text-align: center;
+}
+
+.courtroom-client-grid {
+  display: grid;
+  grid-template-areas:
+    "video message"
+    "video photo";
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.courtroom-counsel-photo {
+  grid-area: photo;
+  align-self: end;
+}
+
+.courtroom-video-project {
+  grid-area: video;
+  grid-row: 1 / span 2;
+}
+
+.courtroom-counsel-photo,
+.courtroom-video-project {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #c5d3e6;
+  border-radius: 10px;
+  background: #f9fbff;
+}
+
+.courtroom-counsel-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center 78%;
+}
+
+.courtroom-counsel-photo figcaption {
+  padding: 0.3rem 0.45rem;
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.3;
+}
+
+.courtroom-video-project {
+  padding: 0.35rem;
+  background: #edf4ff;
+}
+
+.courtroom-video-player {
+  display: block;
+  width: min(100%, 150px);
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  overflow: hidden;
+  border: 1px solid #c5d3e6;
+  border-radius: 12px;
+  background: var(--ink);
+}
+
+.courtroom-video-link {
+  margin: 0.2rem 0 0;
+  text-align: center;
+  font-size: 0.64rem;
+  font-weight: 700;
+}
+
+.courtroom-video-link a {
+  color: var(--blue);
+  text-underline-offset: 0.2em;
+}
+
+.courtroom-podcast-player {
+  margin: 0.55rem 0 0.85rem;
+}
+
+.courtroom-podcast-player iframe {
+  display: block;
+  width: 100%;
+  height: 75px;
+  border: 0;
+  border-radius: 12px;
+}
+
+.courtroom-stage-quote {
+  margin: auto 0 0 !important;
+  padding-top: 1.25rem;
+  color: var(--deep-blue) !important;
+  font: 700 clamp(1.7rem, 3vw, 2.25rem)/1.1 "Dancing Script", cursive !important;
+  text-align: center;
+}
+
+.courtroom-award-display {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  width: 100%;
+  align-items: stretch;
+  gap: 0.75rem;
+  margin: 0.85rem auto 0;
+}
+
+.courtroom-certificate {
+  display: grid;
+  container-type: inline-size;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  aspect-ratio: 1.35;
+  align-self: center;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-content: center;
+  align-items: center;
+  column-gap: 0.3rem;
+  padding: 3px;
+  border: 2px solid #7f9fc8;
+  border-radius: 0;
+  background: #f9fbff;
+  box-shadow: inset 0 0 0 3px #edf4ff, inset 0 0 0 4px #b5ccea;
+  overflow: hidden;
+}
+
+.courtroom-certificate-badge {
+  display: block;
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: center;
+  width: 18px;
+  height: 20px;
+}
+
+.courtroom-certificate-badge svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.courtroom-certificate h4 {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  border-bottom: 1px solid #b5ccea;
+  color: var(--deep-blue);
+  font: 800 0.675rem/1 Fraunces, Georgia, serif;
+  text-align: center;
+}
+
+.courtroom-certificate ul {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0;
+  color: var(--deep-blue);
+  font-size: 0.432rem;
+  line-height: 0.9;
+  list-style: none;
+  text-align: center;
+}
+
+.courtroom-certificate li {
+  padding: 0;
+  font-weight: 600;
+}
+
+@container (min-width: 138px) {
+  .courtroom-certificate ul {
+    font-size: 0.54rem;
+  }
+}
+
+@container (min-width: 165px) {
+  .courtroom-certificate h4 {
+    font-size: 0.7875rem;
+  }
+
+  .courtroom-certificate ul {
+    font-size: 0.63rem;
+  }
+}
+
+@container (min-width: 185px) {
+  .courtroom-certificate h4 {
+    font-size: 0.84375rem;
+  }
+
+  .courtroom-certificate ul {
+    font-size: 0.765rem;
+  }
+}
+
+.courtroom-photo-deck {
+  display: grid;
+  min-width: 0;
+}
+
+.courtroom-photo-deck-stack {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  align-self: center;
+  isolation: isolate;
+}
+
+.courtroom-photo-deck-stack::before,
+.courtroom-photo-deck-stack::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 1px solid #5276a6;
+  border-radius: 0;
+  background: #a9c6eb;
+  content: "";
+  transform: rotate(-1.5deg);
+}
+
+.courtroom-photo-deck-stack::after {
+  background: #c0d8f7;
+  transform: rotate(1.5deg);
+}
+
+.courtroom-photo-deck-cards {
+  display: grid;
+  width: 100%;
+  height: 100%;
+}
+
+.courtroom-photo-deck-cards figure {
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  border-radius: 0;
+  background: #edf4ff;
+  overflow: hidden;
+}
+
+.courtroom-photo-deck-cards img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 920px) {
+  .courtroom-layout {
+    grid-template-columns: minmax(0, 1.35fr) minmax(270px, 1fr);
+    gap: 12px;
+  }
+
+  .courtroom-award-display {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  }
+
+  .courtroom-photo-deck {
+    display: block;
+  }
+
+  .courtroom-photo-deck-stack,
+  .courtroom-photo-deck-cards,
+  .courtroom-photo-deck-cards figure {
+    height: auto;
+  }
+
+  .courtroom-photo-deck-cards img {
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .courtroom-story {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 720px) {
+  .courtroom-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .courtroom-client-grid {
+    grid-template-areas:
+      "message message"
+      "video photo";
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .courtroom-video-project {
+    grid-row: auto;
+  }
+
+  .courtroom-video-player {
+    width: min(100%, 110px);
+  }
+
+  .courtroom-scene-wrap {
+    box-shadow: 4px 4px 0 #c6d6ea;
+  }
+
+  .courtroom-scene {
+    flex: 0 0 auto;
+  }
+
+  .courtroom-story {
+    box-shadow: 4px 4px 0 #c6d6ea;
+  }
+
+  .courtroom-story-card h3 {
+    font-size: 1.7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .courtroom-attorney,
+  .courtroom-marker circle,
+  .courtroom-story-card {
+    transition: none;
+    animation: none;
+  }
+}
+
+.courtroom-scene-wrap,
+.courtroom-story {
+  border-color: #a1bbdc;
+  border-radius: 0;
+  box-shadow: 6px 6px 0 #c6d6ea;
+}
+
+.courtroom-story {
+  background-color: var(--paper);
+  background-image: radial-gradient(circle, rgb(36 88 163 / 9%) 0.6px, transparent 0.8px);
+  background-size: 6px 6px;
+}
+
+.courtroom-scene {
+  border-radius: 0;
+}
+
+.courtroom-scene-topline,
+.courtroom-card-kicker,
+.courtroom-drag-hint {
+  font-family: "DM Mono", monospace;
+}
+
+.courtroom-stage-controls button {
+  border-color: #a1bbdc;
+  border-radius: 0;
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.courtroom-message-box,
+.courtroom-counsel-photo,
+.courtroom-video-project,
+.courtroom-video-player,
+.courtroom-podcast-player iframe {
+  border-radius: 0;
+}
+
+.courtroom-stage-quote {
+  font-family: "Dancing Script", cursive !important;
+  font-style: normal !important;
+}

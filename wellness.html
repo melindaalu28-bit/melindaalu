@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Movement &amp; Wellness | Melinda Lu</title>
+    <meta name="description" content="Physical and mental wellness, food, and movement.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="in-action.css">
+    <link rel="stylesheet" href="cookbook.css">
+    <link rel="stylesheet" href="wellness.css">
+    <script defer src="cookbook-data.js"></script>
+    <script defer src="cookbook.js"></script>
+    <script defer src="wellness.js"></script>
+  </head>
+  <body class="personal-page action-section-page beyond-work-page wellness-page">
+    <header class="site-header">
+      <a class="brand-mark" href="index.html">Melinda Lu</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">About Me</a>
+        <a href="research.html">Research</a>
+        <a href="in-action.html">In Action</a>
+        <a href="beyond-work.html" aria-current="true">Beyond Work</a>
+      </nav>
+    </header>
+
+    <main class="personal-main action-page">
+      <header class="action-masthead">
+        <div class="action-masthead-copy">
+          <div class="action-heading-group">
+            <h1>Beyond <em>Work</em></h1>
+            <h2 class="action-kicker">Things that Make Me Human.</h2>
+          </div>
+          <p class="action-intro">Stay moving and curious to keep creativity alive.<span class="action-hand-note" aria-hidden="true">design / explore / change</span></p>
+        </div>
+      </header>
+      <nav class="action-tabs" aria-label="Beyond Work sections">
+        <a href="creativity.html">Art &amp; Design</a>
+        <a href="places.html">Places &amp; Perspectives</a>
+        <a href="wellness.html" aria-current="page">Movement &amp; Wellness</a>
+        <a href="culture-and-curiosity.html">Culture &amp; Curiosity</a>
+      </nav>
+      <a class="beyond-back" href="beyond-work.html">← Back to the corkboard</a>
+      <div class="portfolio-entries">
+        <section class="wellness-hero" id="movement-and-wellness" aria-labelledby="wellness-title">
+          <div class="wellness-hero-copy">
+            <h2 id="wellness-title">Movement &amp; Wellness</h2>
+            <p>How I stay active.</p>
+          </div>
+        </section>
+
+        <section class="wellness-practice" id="working-out" aria-labelledby="practice-title">
+          <div class="wellness-section-heading">
+            <p class="wellness-eyebrow">My weekly rhythm</p>
+            <h2 id="practice-title">Track my workout split with me!</h2>
+            <p>Choose a day to see the movement that shapes my week.</p>
+          </div>
+          <div class="wellness-week-selector" id="wellness-week-selector" role="group" aria-label="Choose a workout day">
+            <button type="button" data-day="mon"><span class="wellness-day-name">Mon</span><span class="wellness-day-icon" aria-hidden="true"></span></button>
+            <button type="button" data-day="tue"><span class="wellness-day-name">Tue</span><span class="wellness-day-icon" aria-hidden="true"></span></button>
+            <button type="button" data-day="wed"><span class="wellness-day-name">Wed</span><span class="wellness-day-icon" aria-hidden="true"></span></button>
+            <button type="button" data-day="thu"><span class="wellness-day-name">Thu</span><span class="wellness-day-icon" aria-hidden="true"></span></button>
+            <button type="button" data-day="fri"><span class="wellness-day-name">Fri</span><span class="wellness-day-icon" aria-hidden="true"></span></button>
+            <button type="button" data-day="sat"><span class="wellness-day-name">Sat</span><span class="wellness-day-icon" aria-hidden="true"></span></button>
+          </div>
+          <article class="wellness-workout-card" id="wellness-workout-card" aria-live="polite" aria-atomic="true"></article>
+          <section class="wellness-week-overview" aria-labelledby="week-overview-title">
+            <div>
+              <p class="wellness-eyebrow">At a glance</p>
+              <h3 id="week-overview-title">A balanced week</h3>
+            </div>
+            <div class="wellness-week-summary">
+              <div><strong>3</strong><span>strength days</span></div>
+              <div><strong>2</strong><span>running &amp; conditioning</span></div>
+              <div><strong>1</strong><span>active-rest day</span></div>
+            </div>
+            <div class="wellness-week-bar" aria-hidden="true">
+              <span class="wellness-week-bar-strength"></span><span class="wellness-week-bar-cardio"></span><span class="wellness-week-bar-rest"></span>
+            </div>
+            <p class="wellness-week-caption">A snapshot of the six-day split—built around effort and recovery.</p>
+          </section>
+        </section>
+
+        <section class="wellness-bests" aria-labelledby="bests-title">
+          <div class="wellness-section-heading">
+            <p class="wellness-eyebrow">Little wins, earned over time</p>
+            <h2 class="wellness-bests-title" id="bests-title">
+              <span>Chasing Personal Bests</span>
+              <span class="wellness-bests-trophy" aria-hidden="true">
+                <svg class="wellness-icon" viewBox="0 0 100 100">
+                  <path d="M31 13h38v20c0 18-9 28-19 28S31 51 31 33V13Z" fill="#e6c982" stroke="currentColor" stroke-width="4"/>
+                  <path d="M31 21H17v10c0 12 9 18 18 18m34-28h14v10c0 12-9 18-18 18M50 61v17m-17 8h34M39 78h22v8H39z" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="m50 25 3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1 3-7Z" fill="#fff8e4"/>
+                </svg>
+              </span>
+            </h2>
+            <p>Personal records that keep me curious about what's next.</p>
+          </div>
+          <div class="wellness-record-categories">
+            <section class="wellness-record-category" aria-labelledby="strength-records-title">
+              <h3 id="strength-records-title"><span class="record-category-icon" aria-hidden="true">✳</span>Strength</h3>
+              <div class="wellness-record-grid">
+                <article class="wellness-record"><span class="record-label">Pullups</span><strong>4</strong><span class="record-unit">reps</span></article>
+                <article class="wellness-record wellness-record--accent"><span class="record-label">Pushups</span><strong>16</strong><span class="record-unit">reps</span></article>
+                <article class="wellness-record wellness-record--accent"><span class="record-label">Barbell Squats</span><strong>140</strong><span class="record-unit">lbs</span></article>
+                <article class="wellness-record"><span class="record-label">Bench Press</span><strong>80</strong><span class="record-unit">lbs</span></article>
+              </div>
+            </section>
+            <section class="wellness-record-category" aria-labelledby="running-records-title">
+              <h3 id="running-records-title"><span class="record-category-icon" aria-hidden="true">↗</span>Running</h3>
+              <div class="wellness-record-grid">
+                <article class="wellness-record"><span class="record-label">100 Meter</span><strong>13.04</strong><span class="record-unit">seconds</span></article>
+                <article class="wellness-record"><span class="record-label">400 Meter</span><strong>1:03</strong><span class="record-unit">minutes</span></article>
+                <article class="wellness-record"><span class="record-label">1 Mile</span><strong>8:17</strong><span class="record-unit">minutes</span></article>
+                <article class="wellness-record wellness-record--accent"><span class="record-label">5K</span><strong>29:05</strong><span class="record-unit">minutes</span></article>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="wellness-reflection" id="gratitude-journaling" aria-labelledby="gratitude-title">
+          <div class="wellness-reflection-copy">
+            <p class="wellness-eyebrow">A daily reset</p>
+            <h2 id="gratitude-title">Gratitude Journaling</h2>
+            <p class="wellness-gratitude-copy">Everyday, I write down 5 things I'm grateful for.</p>
+          </div>
+          <div class="gratitude-prompts" role="group" aria-label="Gratitude journaling prompts">
+            <button type="button" class="gratitude-prompt gratitude-prompt--one">Did I learn a new lesson in class?</button>
+            <button type="button" class="gratitude-prompt gratitude-prompt--two">Did a friend go out of their way for me?</button>
+            <button type="button" class="gratitude-prompt gratitude-prompt--three">Did my workout go better than expected?</button>
+            <button type="button" class="gratitude-prompt gratitude-prompt--four">Did I have a great meal?</button>
+            <button type="button" class="gratitude-prompt gratitude-prompt--five">Did I hear a new song on the radio?</button>
+          </div>
+          <p class="gratitude-selected-prompt" id="gratitude-selected-prompt" aria-live="polite">Choose a prompt to start a reflection.</p>
+          <label class="wellness-journal-label" for="wellness-journal-note">A thought to keep (nothing is saved)</label>
+          <textarea id="wellness-journal-note" rows="3" maxlength="500" placeholder="Try it!"></textarea>
+        </section>
+
+        <div class="wellness-food" id="food">
+          <div class="wellness-section-heading">
+            <p class="wellness-eyebrow">Fuel for the day</p>
+          </div>
+          <section class="cookbook" id="made-at-home" aria-label="Made at Home cookbook">
+            <div class="cookbook-closed" id="cookbook-closed">
+              <button class="cookbook-cover" type="button" id="cookbook-open" aria-label="Open the Made at Home cookbook">
+                <span class="cookbook-cover-edition">A personal recipe collection</span>
+                <span class="cookbook-cover-title">Made <i>at</i><br>Home</span>
+                <span class="cookbook-cover-drawing" aria-hidden="true">
+                  <svg viewBox="0 0 220 130" fill="none">
+                    <path d="M37 106c54-3 100-23 145-79M80 96c-21-2-29-14-31-26 15 1 27 8 36 21M105 82c-17-1-26-10-28-23 14 0 24 6 33 18M128 66c-15-1-23-9-24-21 12 0 22 5 29 16M150 49c-12-3-18-10-18-20 11 1 18 5 22 15M107 82c5-18 17-28 29-29-2 14-9 24-23 32M133 65c4-17 13-27 25-30-1 14-7 23-19 32M157 47c2-13 9-22 20-26 0 11-5 20-15 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="cookbook-cover-bottom">Recipes to return to <span aria-hidden="true">↗</span></span>
+              </button>
+              <noscript><p>Enable JavaScript to open the cookbook.</p></noscript>
+            </div>
+            <div class="cookbook-reader" id="cookbook-reader" hidden>
+              <div class="cookbook-toolbar">
+                <button type="button" id="cookbook-close">← Close book</button>
+                <button type="button" id="cookbook-contents-toggle" aria-expanded="false" aria-controls="cookbook-contents">Table of contents</button>
+              </div>
+              <nav class="cookbook-tabs" id="cookbook-tabs" aria-label="Cookbook chapters"></nav>
+              <div class="cookbook-contents" id="cookbook-contents" hidden>
+                <h4>Inside the book</h4>
+                <div id="cookbook-contents-list"></div>
+              </div>
+              <div class="cookbook-spread" id="cookbook-spread" tabindex="0" aria-label="Ingredients list. Use left and right arrow keys to navigate."></div>
+              <div class="cookbook-navigation">
+                <button type="button" id="cookbook-previous">← Previous</button>
+                <span id="cookbook-position" aria-live="polite"></span>
+                <button type="button" id="cookbook-next">Next →</button>
+              </div>
+              <p class="cookbook-hint">Swipe or use the arrow keys to turn the page.</p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+  </body>
+</html>

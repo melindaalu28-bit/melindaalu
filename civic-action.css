@@ -1,0 +1,1336 @@
+.civic-action {
+  --civic-navy: var(--deep-blue);
+  --civic-ballot-paper: #fff6e5;
+  margin-block: clamp(1.5rem, 5vw, 3rem);
+  line-height: 1.55;
+}
+
+.civic-action,
+.civic-action [id] {
+  scroll-margin-top: 6rem;
+}
+
+.civic-action :focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+
+.civic-heading {
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.civic-heading h2,
+.civic-step h3 {
+  margin: 0;
+  font: 800 clamp(1.65rem, 4vw, 2.8rem)/1.12 Fraunces, Georgia, serif;
+}
+
+.civic-heading ol {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem 2rem;
+  padding-inline-start: 1.5rem;
+  font-weight: 700;
+}
+
+.civic-step {
+  margin-bottom: 1.25rem;
+  padding: clamp(1.1rem, 4vw, 2.7rem);
+  border: 1px solid #a1bbdc;
+  border-radius: 0.75rem;
+}
+
+.civic-step h4 {
+  margin-top: 0;
+}
+
+.civic-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.2rem, 4vw, 2.5rem);
+  align-items: start;
+}
+
+.civic-protest {
+  overflow: hidden;
+}
+
+.civic-protest,
+.civic-vote {
+  background-color: #e3efff;
+  background-image: radial-gradient(circle, rgb(36 88 163 / 25%) 1.4px, transparent 1.6px);
+  background-size: 18px 18px;
+}
+
+.civic-priorities-heading {
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+}
+
+.civic-priorities-heading h3 {
+  font-size: clamp(1.65rem, 3.4vw, 2.45rem);
+}
+
+.civic-placard {
+  width: fit-content;
+  margin: 0.85rem 0 0;
+  margin-inline-start: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  border: 2px solid currentColor;
+  background: var(--paper);
+  color: var(--civic-navy);
+  box-shadow: 4px 4px var(--civic-navy);
+  font: 800 clamp(1.15rem, 2.8vw, 1.8rem)/1.25 Fraunces, Georgia, serif;
+  transform: rotate(-3deg);
+  white-space: nowrap;
+}
+
+@media (width > 700px) {
+  .civic-protest .civic-split {
+    grid-template-columns: minmax(0, 1fr) clamp(13.5rem, 31.5vw, 21rem);
+  }
+
+  .civic-protest .civic-video {
+    margin-block-start: 0.75rem;
+  }
+}
+
+.civic-deck-stack {
+  position: relative;
+  isolation: isolate;
+}
+
+.civic-deck-stack::before,
+.civic-deck-stack::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 1px solid #5276a6;
+  border-radius: 0.65rem;
+  background: #a9c6eb;
+  content: "";
+  transform: rotate(-1.5deg);
+}
+
+.civic-deck-stack::after {
+  background: #c0d8f7;
+  transform: rotate(1.5deg);
+}
+
+.civic-deck-cards {
+  display: grid;
+}
+
+.civic-deck-cards.is-ready {
+  grid-template-columns: minmax(0, 1fr);
+  touch-action: pan-y pinch-zoom;
+  cursor: grab;
+  user-select: none;
+}
+
+.civic-deck-cards.is-dragging {
+  cursor: grabbing;
+}
+
+.civic-deck figure {
+  min-width: 0;
+  margin: 0;
+  border-radius: 0.65rem;
+  background: #e3efff;
+}
+
+.civic-deck-cards.is-ready figure {
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+
+.civic-deck-cards.is-ready :is(.is-current, .is-tossing) {
+  visibility: visible;
+}
+
+.civic-deck-cards .is-tossing {
+  z-index: 1;
+  pointer-events: none;
+}
+
+.civic-deck img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  border-radius: 0.65rem 0.65rem 0 0;
+}
+
+.civic-deck figcaption {
+  padding: 0.55rem 0.65rem;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.civic-deck-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.2rem 0.75rem;
+  margin-top: 0.9rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.civic-deck-meta p {
+  margin: 0;
+}
+
+.civic-deck .civic-note {
+  margin-block: 1rem 0;
+  padding-inline-start: 0;
+  border-inline-start: 0;
+  color: var(--civic-navy);
+  font: 700 clamp(1.2rem, 2.5vw, 1.7rem)/1.25 Fraunces, Georgia, serif;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.civic-deck .civic-note strong {
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.civic-action button {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.civic-copy {
+  display: block;
+  margin: 0.75rem auto;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid currentColor;
+  border-radius: 0.25rem;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.civic-guide {
+  --guide-rule: #b6a891;
+  --guide-row: #f4ead6;
+}
+
+.civic-guide,
+.civic-mail {
+  border-color: var(--blue);
+  background-color: var(--blue);
+  background-image: repeating-linear-gradient(135deg, rgb(245 246 255 / 10%) 0 1px, transparent 1px 12px);
+  color: #f5f6ff;
+}
+
+.civic-guide :focus-visible {
+  outline-color: #f5f6ff;
+}
+
+.civic-guide > h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.civic-guide-check {
+  display: grid;
+  flex: none;
+  width: clamp(3.6rem, 10vw, 7.4rem);
+  aspect-ratio: 1;
+  place-items: center;
+  border: 0.08em solid currentColor;
+  border-radius: 0.15em;
+  font: 700 clamp(2.4rem, 7vw, 5.5rem)/1 system-ui, sans-serif;
+}
+
+.civic-voted-sticker:not([hidden]) {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  align-self: center;
+  padding: 0.55em 0.7em;
+  border: 3px double #565f99;
+  border-radius: 50%;
+  background: #fff6e5;
+  color: #30396b;
+  box-shadow: 0 0.15rem 0 #30396b;
+  font: 600 clamp(1.65rem, 4.5vw, 3.4rem)/1 "Barlow Condensed", "Arial Narrow", sans-serif;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transform: rotate(8deg);
+}
+
+.civic-ballot-preview {
+  position: relative;
+  margin-block-start: 1.75rem;
+}
+
+.civic-ballot-preview > summary {
+  display: grid;
+  place-items: center;
+  width: min(94%, 26rem);
+  min-height: 4rem;
+  margin-inline: auto;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid #a99d87;
+  border-inline: 0.7rem solid #c3ad86;
+  border-radius: 2rem / 0.65rem;
+  background: linear-gradient(#d5c19c, #fff6e5 28% 70%, #c9b28b);
+  color: #30396b;
+  box-shadow: 0 0.3rem 0.55rem rgb(37 45 92 / 40%);
+  font: 800 clamp(1.4rem, 3vw, 2rem)/1.15 Fraunces, Georgia, serif;
+  text-align: center;
+  text-transform: uppercase;
+  cursor: grab;
+  touch-action: pan-x pinch-zoom;
+  user-select: none;
+}
+
+.civic-ballot-preview > summary::-webkit-details-marker {
+  display: none;
+}
+
+.civic-ballot-preview > summary:active {
+  cursor: grabbing;
+}
+
+.civic-ballot-preview > summary:hover {
+  box-shadow: 0 0.4rem 0.75rem rgb(37 45 92 / 65%);
+}
+
+.civic-ballot-preview[open] > summary {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 0;
+  inset-inline: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .civic-ballot-preview[open] > .civic-paper {
+    animation: civic-ballot-unroll 520ms ease-out;
+  }
+
+  .civic-ballot-preview[open] > summary {
+    animation: civic-ballot-roller 520ms ease-out;
+  }
+}
+
+@keyframes civic-ballot-unroll {
+  from { clip-path: inset(0 0 100%); }
+  to { clip-path: inset(0 0 -0.5rem); }
+}
+
+@keyframes civic-ballot-roller {
+  0% {
+    inset-block-start: 0;
+    visibility: visible;
+    opacity: 1;
+  }
+
+  75% {
+    opacity: 1;
+  }
+
+  100% {
+    inset-block-start: 100%;
+    visibility: visible;
+    opacity: 0;
+  }
+}
+
+.civic-paper {
+  padding: clamp(1rem, 3vw, 1.6rem);
+  border: 1px solid #829dbc;
+  border-top: 0.45rem double var(--civic-navy);
+  background: var(--paper);
+  box-shadow: 4px 4px #b9cee9;
+}
+
+.civic-ballot legend {
+  font: 800 1.56rem/1.2 Fraunces, Georgia, serif;
+}
+
+.civic-guide .civic-paper h4 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 17cqi;
+  margin: 0.5rem 0 0;
+  padding-inline: 3cqi;
+  border-radius: 0.25rem;
+  background: var(--blue);
+  color: #f5f6ff;
+  font: 600 8.8cqi/1.05 "Barlow Condensed", "Arial Narrow", sans-serif;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.civic-guide .civic-paper h4 span {
+  flex: none;
+  font-size: min(var(--ballot-heading-size, 1em), 10.5cqi);
+  letter-spacing: 0.045em;
+}
+
+.civic-guide .civic-paper {
+  --guide-column-gap: clamp(1.2rem, 4vw, 2.5rem);
+  --guide-row-outset: clamp(0.35rem, 1.2vw, 0.85rem);
+  gap: var(--guide-column-gap);
+  border-color: var(--guide-rule);
+  border-block-width: 0.45rem;
+  border-block-style: double;
+  border-radius: 0.35rem;
+  background: var(--civic-ballot-paper);
+  color: var(--ink);
+  box-shadow: 0 0.35rem 0 #414b83;
+}
+
+.civic-guide .civic-paper > div {
+  container-type: inline-size;
+}
+
+.civic-guide-callout {
+  position: relative;
+  left: 50%;
+  width: max-content;
+  margin: 0.85rem 0;
+  padding-block: 0.55rem;
+  color: #30396b;
+  font: 600 min(34px, 8.5cqi)/1.25 "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: -0.015em;
+  text-align: center;
+  transform: translateX(-50%) scaleX(0.86);
+  white-space: nowrap;
+}
+
+.civic-guide-intro {
+  margin-block: 1rem 1.25rem;
+  margin-inline: auto;
+  text-align: center;
+  transform: rotate(3deg);
+}
+
+.civic-candidates {
+  margin: 0 calc(-1 * var(--guide-row-outset));
+  padding: 0;
+  list-style: none;
+  font-size: 1.15rem;
+}
+
+.civic-candidates li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0 0.65rem;
+  padding: 0.45rem 0.7rem;
+  border-bottom: 1px solid var(--guide-rule);
+}
+
+.civic-candidates li:nth-child(odd),
+.civic-propositions tbody tr:nth-child(odd) {
+  background: var(--guide-row);
+}
+
+.civic-candidates li::before,
+.civic-propositions td::before {
+  display: inline-block;
+  width: 0.95rem;
+  height: 0.55rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  content: "";
+}
+
+.civic-candidates li::before {
+  margin-top: 0.5em;
+}
+
+.civic-candidates span {
+  grid-column: 2;
+  font-size: 1rem;
+}
+
+@media (width > 700px) {
+  .civic-measures {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+  }
+
+  .civic-measures .civic-propositions {
+    flex: 1;
+  }
+
+  .civic-measures::before {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: calc(var(--guide-column-gap) / -2);
+    border-inline-start: 1px dashed var(--guide-rule);
+    content: "";
+  }
+}
+
+.civic-ballot fieldset {
+  display: grid;
+  min-width: 0;
+  margin: 0;
+  padding: 0.6rem 0 0;
+  border: 0;
+}
+
+.civic-ballot fieldset label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 44px;
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid #b6a891;
+  font-size: 1.25em;
+  cursor: pointer;
+}
+
+.civic-ballot fieldset label:nth-of-type(odd) {
+  background: #f4ead6;
+}
+
+.civic-ballot input[type="checkbox"] {
+  width: 1.25rem;
+  height: 0.85rem;
+  margin: 0;
+  accent-color: var(--civic-navy);
+}
+
+@media (forced-colors: none) {
+  .civic-ballot input[type="checkbox"] {
+    appearance: none;
+    border: 1.5px solid var(--civic-navy);
+    border-radius: 50%;
+    background: var(--civic-ballot-paper);
+  }
+
+  .civic-ballot input[type="checkbox"]:checked {
+    background: var(--civic-navy);
+    box-shadow: inset 0 0 0 2px var(--civic-ballot-paper);
+  }
+}
+
+.civic-action input[type="text"],
+.civic-action textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.55rem;
+  border: 1px solid #7190b5;
+  border-radius: 0.25rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.civic-action textarea {
+  resize: vertical;
+}
+
+.civic-drop-area {
+  position: relative;
+  display: flow-root;
+  align-self: center;
+  text-align: center;
+}
+
+.civic-receptacle {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  width: min(100%, 16rem);
+  min-height: 5.25rem;
+  margin: 2.9rem auto 0.35rem;
+  padding: 1.55rem 0.7rem 0.6rem;
+  border: 2px solid var(--civic-navy);
+  border-radius: 0.4rem;
+  background: var(--civic-navy);
+  color: var(--paper);
+  box-shadow: 5px 5px #9fb7d7;
+}
+
+.civic-receptacle::before {
+  position: absolute;
+  inset: 0.6rem 22% auto;
+  height: 0.35rem;
+  border-radius: 1rem;
+  background: #0a203c;
+  content: "";
+}
+
+.civic-letter-drop-area {
+  display: grid;
+  grid-template-columns: minmax(4rem, 1fr) minmax(0, 2fr);
+  align-items: center;
+  gap: clamp(0.65rem, 2vw, 1.25rem);
+  margin-block-start: clamp(1.5rem, 3vw, 2.5rem);
+  padding-block-end: 1.75rem;
+}
+
+.civic-letter-drop-area .civic-insert {
+  position: relative;
+  top: auto;
+  left: auto;
+  display: grid;
+  width: 5rem;
+  height: 3.5rem;
+  padding: 0;
+  place-items: center;
+  border: 1px solid #849bb8;
+  border-radius: 0.2rem;
+  background: var(--paper);
+  color: var(--civic-navy);
+  box-shadow: 2px 3px #9fb7d7;
+  font-size: 2.4rem;
+  transform: rotate(-9deg);
+  transition: transform 350ms ease, opacity 350ms ease;
+  touch-action: none;
+}
+
+.civic-letter-drop-area .civic-insert.is-dragging {
+  z-index: 2;
+  cursor: grabbing;
+  transition: none;
+}
+
+.civic-letter-drop-area:has(.is-deposited) .civic-insert {
+  visibility: hidden;
+  opacity: 0;
+  transform: rotate(-9deg) scale(0.8);
+}
+
+.civic-receptacle:hover:not(:disabled) {
+  filter: brightness(1.2);
+}
+
+.civic-receptacle:disabled {
+  cursor: default;
+}
+
+.civic-mail :is(.civic-letter, .civic-fellowship) {
+  color: var(--ink);
+}
+
+.civic-mail :is(a, button):focus-visible {
+  outline-color: #f5f6ff;
+}
+
+.civic-mail .civic-projects {
+  margin-block-start: clamp(0.5rem, 1.5vw, 1rem);
+}
+
+.civic-mail {
+  padding-block: clamp(1rem, 3vw, 2rem);
+}
+
+.civic-mail .civic-split {
+  row-gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.civic-mail .civic-split > .civic-placard {
+  grid-column: 1 / -1;
+  justify-self: center;
+  margin: 0;
+}
+
+.civic-letter-form {
+  margin-block-start: clamp(0.5rem, 2vw, 1rem);
+}
+
+.civic-mailbox {
+  width: min(100%, 20rem);
+  min-height: 8rem;
+  margin: 0;
+  padding: 3rem 0.8rem 1rem;
+  border-color: var(--blue);
+  border-radius: 2rem 2rem 0.4rem 0.4rem;
+  background: var(--blue);
+  color: #fff;
+  box-shadow: 5px 5px #9fb7d7;
+}
+
+.civic-mailbox::before {
+  inset: 2rem 23% auto;
+  height: 0.45rem;
+  border: 1px solid #091a31;
+  background: #091a31;
+}
+
+.civic-mailbox::after {
+  position: absolute;
+  z-index: -1;
+  inset-block-start: 100%;
+  inset-inline-start: calc(50% - 0.4rem);
+  width: 0.8rem;
+  height: var(--mailbox-pole-height, 2rem);
+  border-radius: 0 0 0.15rem 0.15rem;
+  background: linear-gradient(90deg, #56616c, #87919a 50%, #56616c);
+  content: "";
+}
+
+.civic-mailbox .civic-mailbox-flag {
+  position: absolute;
+  inset-block-start: 2rem;
+  inset-inline-end: 0.8rem;
+  width: 0.65rem;
+  height: 1.7rem;
+  border: 1px solid #8e2529;
+  border-radius: 0.2rem 0.2rem 0 0;
+  background: #c83e45;
+}
+
+.civic-mailbox > span:last-child {
+  position: relative;
+  display: inline-block;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+}
+
+.civic-letter-drop-area .civic-mailbox {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: stretch;
+}
+
+.civic-mailbox.is-drop-target {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+
+.civic-capitol {
+  display: grid;
+  grid-column: 1;
+  grid-row: 1;
+  justify-items: center;
+  gap: 0.35rem;
+  width: min(100%, 8rem);
+  justify-self: center;
+  padding: 0.5rem 0.35rem;
+  border: 1px solid #a1bbdc;
+  border-radius: 0.35rem;
+  background: var(--paper);
+  color: var(--civic-navy);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.civic-capitol[hidden] {
+  display: none;
+}
+
+.civic-capitol-image {
+  display: block;
+  width: 100%;
+  max-width: 6rem;
+  color: var(--blue);
+}
+
+.civic-mail .civic-capitol:focus-visible {
+  outline-color: var(--civic-navy);
+}
+
+.civic-capitol:hover {
+  background: #e3efff;
+}
+
+.civic-fellowship {
+  margin: 0;
+  background: var(--paper);
+  border: 1px solid #a1bbdc;
+}
+
+.civic-fellowship img {
+  width: 100%;
+  height: auto;
+}
+
+.civic-fellowship figcaption {
+  padding: 0.9rem 1rem;
+  text-align: center;
+}
+
+.civic-fellowship h4,
+.civic-fellowship p {
+  margin: 0;
+}
+
+.civic-fellowship h4 {
+  font: 600 clamp(0.95rem, 1.8vw, 1.2rem)/1.2 "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.civic-fellowship-subtitle {
+  font-style: italic;
+}
+
+.civic-fellowship p {
+  margin-top: 0.35rem;
+  font-size: clamp(0.78rem, 1.35vw, 0.95rem);
+  line-height: 1.45;
+}
+
+.civic-letter label {
+  display: block;
+  font-weight: 600;
+}
+
+.civic-letter label:not(:first-child) {
+  margin-top: 0.65rem;
+}
+
+.civic-status:empty {
+  margin: 0;
+}
+
+.civic-status {
+  text-align: center;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .civic-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .civic-letter-drop-area {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .civic-letter-drop-area :is(.civic-insert, .civic-capitol) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .civic-letter-drop-area .civic-mailbox {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .civic-insert {
+    transition: none;
+  }
+}
+
+.civic-note {
+  margin-block: 1.15rem;
+  padding-inline-start: 0.85rem;
+  border-inline-start: 3px solid currentColor;
+}
+
+.civic-video {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.65rem;
+  width: min(100%, 21rem);
+  justify-self: center;
+  text-align: right;
+}
+
+.civic-video-headline {
+  justify-self: center;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 0.75rem 0.85rem;
+  border-radius: 0.65rem;
+  background: var(--civic-navy);
+  color: var(--paper);
+  font: 700 clamp(1.125rem, 2vw, 1.4rem)/1.2 Fraunces, Georgia, serif;
+  text-align: center;
+}
+
+.civic-mail-note {
+  justify-self: center;
+  width: fit-content;
+  max-width: 100%;
+  margin-block-start: clamp(1rem, 3vw, 2rem);
+  background: var(--deep-blue);
+  color: var(--paper);
+  font-size: clamp(1.40625rem, 2.5vw, 1.75rem);
+  text-align: center;
+}
+
+.civic-mail-note span {
+  max-inline-size: none;
+  margin-inline: 0;
+}
+
+.civic-video-headline span {
+  display: block;
+  max-inline-size: 21ch;
+  margin-inline: auto;
+  text-wrap: balance;
+}
+
+.civic-video-headline strong {
+  display: block;
+  margin-top: 0.2em;
+  color: var(--sky);
+  font-size: 1.18em;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.civic-mail-note strong {
+  color: var(--sky);
+  white-space: normal;
+}
+
+.civic-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #5276a6;
+  border-radius: 0.65rem;
+  background: var(--paper);
+}
+
+.civic-video > a {
+  justify-self: unsafe center;
+  inline-size: max-content;
+  color: var(--civic-navy);
+  font: 600 min(32px, 9.55cqi)/1.2 "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: -0.015em;
+  text-align: center;
+  text-underline-offset: 0.2em;
+  transform: scaleX(0.72);
+  white-space: nowrap;
+}
+
+.civic-propositions {
+  width: calc(100% + 2 * var(--guide-row-outset));
+  margin-inline: calc(-1 * var(--guide-row-outset));
+  border-collapse: collapse;
+  font-size: 1.15rem;
+}
+
+.civic-propositions th,
+.civic-propositions td {
+  padding: 0.55rem 0.5rem;
+  border-bottom: 1px solid var(--guide-rule);
+}
+
+.civic-propositions th:first-child {
+  text-align: start;
+}
+
+.civic-propositions thead {
+  background: #ede3cf;
+  font-size: 1rem;
+}
+
+.civic-propositions tbody th {
+  font-weight: 600;
+}
+
+.civic-propositions td {
+  width: 3rem;
+  border-inline-start: 1px solid var(--guide-rule);
+  text-align: center;
+}
+
+.civic-voting-tools {
+  text-align: center;
+}
+
+.civic-vote-heading {
+  container-type: inline-size;
+  margin-block-end: 1.5rem;
+}
+
+.civic-vote-sheet {
+  container-type: inline-size;
+}
+
+.civic-vote-sheet:has(.civic-ballot[hidden]) {
+  align-self: center;
+}
+
+.civic-vote-sheet:has(.civic-ballot[hidden]) .civic-vote-instruction {
+  display: none;
+}
+
+.civic-vote-sheet .civic-voted-sticker:not([hidden]) {
+  width: fit-content;
+  margin-inline: auto;
+}
+
+.civic-vote-message {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  width: fit-content;
+  margin: 0.45em 0;
+  color: var(--civic-navy);
+  font: italic 800 clamp(2.25rem, 7vw, 5rem)/1 Fraunces, Georgia, serif;
+  transform: rotate(-5deg);
+}
+
+.civic-vote-message strong {
+  white-space: nowrap;
+  text-shadow: 0.04em 0.04em #a7c8f4;
+}
+
+.civic-megaphone {
+  position: relative;
+  display: block;
+  width: 1.35em;
+  height: 0.95em;
+}
+
+.civic-megaphone::before,
+.civic-megaphone::after {
+  position: absolute;
+  content: "";
+}
+
+.civic-megaphone::before {
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(100deg, #244f93 20%, #f9fbff 21% 86%, #173b74 87%);
+  clip-path: polygon(0 35%, 21% 35%, 100% 0, 100% 100%, 21% 65%, 0 65%);
+  border-radius: 0.15em;
+}
+
+.civic-megaphone::after {
+  inset: 52% auto auto 23%;
+  width: 0.18em;
+  height: 0.48em;
+  border-radius: 0 0 0.08em 0.08em;
+  background: var(--civic-navy);
+  transform: rotate(-20deg);
+}
+
+.civic-vote-form .civic-ballot {
+  position: relative;
+  border-color: #b6a891;
+  border-block: 0.45rem double #b6a891;
+  background: var(--civic-ballot-paper);
+  cursor: grab;
+  touch-action: none;
+}
+
+.civic-vote-form .civic-ballot.is-dragging {
+  z-index: 2;
+  cursor: grabbing;
+  user-select: none;
+}
+
+.civic-ballot-drag-hint {
+  margin: 0.9rem 0 0;
+  padding-block-start: 0.65rem;
+  border-top: 1px dashed #b6a891;
+  color: var(--muted);
+  font-size: 1.125rem;
+}
+
+.civic-vote-instruction {
+  position: relative;
+  left: 50%;
+  width: max-content;
+  margin: 0 0 1rem;
+  padding: 0.55rem min(0.9rem, 2.5cqi);
+  border: 2px solid var(--civic-navy);
+  background: #fff;
+  color: var(--civic-navy);
+  box-shadow: 4px 4px var(--civic-navy);
+  font: 600 min(2.7rem, 6.42cqi)/1.15 "Barlow Condensed", "Arial Narrow", sans-serif;
+  text-align: center;
+  transform: translateX(-50%) scaleX(0.85);
+  white-space: nowrap;
+}
+
+.civic-polling-place {
+  display: grid;
+  justify-items: center;
+  align-self: center;
+  justify-self: end;
+  gap: 0.45rem;
+  margin-block-start: 1.25rem;
+  padding: 0.3rem;
+  color: var(--civic-navy);
+}
+
+.civic-polling-scene {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.25em;
+  font-size: min(7rem, calc((100cqi - 0.75rem) / 6.2));
+}
+
+.civic-polling-caption {
+  font: 600 clamp(1.15rem, 2.4vw, 1.75rem)/1.15 "Barlow Condensed", "Arial Narrow", sans-serif;
+  text-align: center;
+}
+
+.civic-polling-place:hover {
+  color: var(--blue);
+}
+
+.civic-polling-line {
+  display: flex;
+  gap: 0.25em;
+}
+
+.civic-polling-line i {
+  position: relative;
+  width: 0.87em;
+  height: 1.65em;
+}
+
+.civic-polling-line i::before,
+.civic-polling-line i::after {
+  position: absolute;
+  background: currentColor;
+  content: "";
+}
+
+.civic-polling-line i::before {
+  inset: 0 auto auto 30%;
+  width: 40%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.civic-polling-line i::after {
+  inset: 0.36em 0 0;
+  clip-path: polygon(43% 0, 57% 0, 100% 30%, 92% 40%, 58% 18%, 58% 49%, 92% 94%, 81% 100%, 50% 60%, 19% 100%, 8% 94%, 42% 49%, 42% 18%, 8% 40%, 0 30%);
+}
+
+.civic-polling-booth {
+  position: relative;
+  width: 2.65em;
+  height: 2.9em;
+  border: 0.09em solid currentColor;
+  border-bottom: 0;
+  border-radius: 0.2rem 0.2rem 0 0;
+}
+
+.civic-polling-booth::before {
+  position: absolute;
+  inset: 0.08em 0.08em 0.42em;
+  border-bottom: 0.08em dashed currentColor;
+  background: repeating-linear-gradient(90deg, #698cc1 0 0.26em, #9db7de 0.26em 0.52em);
+  content: "";
+}
+
+.civic-action .civic-ballot-box {
+  width: min(100%, 27.5rem);
+  min-height: 15rem;
+  margin-block-start: 1rem;
+  padding: 4.25rem 0.7rem 0.75rem;
+  border-color: #173b74;
+  border-radius: 0.4rem 0.4rem 0.65rem 0.65rem;
+  background: linear-gradient(#7293c6 0 27%, #264b86 27% 30%, #e9f0fa 30% 100%);
+  color: var(--civic-navy);
+}
+
+.civic-ballot-box::before {
+  inset: 1.56rem 26% auto;
+  height: 0.75rem;
+  box-shadow: 0 1px #a9c4e8;
+}
+
+.civic-ballot-box span {
+  display: inline-block;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid currentColor;
+  font: 600 clamp(1.95rem, 4vw, 2.44rem)/1 "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.civic-ballot-box.is-drop-target {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+
+.civic-ballot-box.is-deposited + .civic-status {
+  font-size: 1.25em;
+}
+
+@media (width > 700px) {
+  .civic-mail .civic-split {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  .civic-polling-scene {
+    font-size: calc((100cqi - clamp(1.2rem, 4vw, 2.5rem) - 1.2rem) / 12.4);
+  }
+
+  .civic-voting-tools {
+    grid-column: 2;
+    align-self: center;
+  }
+}
+
+.civic-projects {
+  display: grid;
+  gap: 1rem;
+}
+
+.civic-action {
+  --civic-ballot-paper: var(--paper);
+  --guide-rule: #a1bbdc;
+  --guide-row: #eaf1fb;
+}
+
+.civic-step {
+  border-color: #a1bbdc;
+  border-radius: 0;
+  box-shadow: 6px 6px 0 #c6d6ea;
+}
+
+.civic-guide,
+.civic-mail {
+  border-color: #a1bbdc;
+  background-color: var(--paper);
+  background-image: radial-gradient(circle, rgb(36 88 163 / 11%) 0.7px, transparent 0.9px);
+  background-size: 6px 6px;
+  color: var(--ink);
+}
+
+.civic-guide :focus-visible,
+.civic-mail :is(a, button):focus-visible {
+  outline-color: var(--blue);
+}
+
+.civic-protest,
+.civic-vote {
+  background-color: var(--sky);
+  background-image: radial-gradient(circle, rgb(36 88 163 / 20%) 0.7px, transparent 0.9px);
+  background-size: 6px 6px;
+}
+
+.civic-deck-stack::before,
+.civic-deck-stack::after,
+.civic-deck figure,
+.civic-deck img,
+.civic-video video,
+.civic-fellowship,
+.civic-paper,
+.civic-guide .civic-paper h4,
+.civic-video-headline,
+.civic-action input[type="text"],
+.civic-action textarea {
+  border-radius: 0;
+}
+
+.civic-deck-meta,
+.civic-ballot-drag-hint,
+.civic-status {
+  font-family: "DM Mono", monospace;
+}
+
+.civic-guide .civic-paper {
+  border-color: var(--guide-rule);
+  border-radius: 0;
+  background: var(--paper);
+  box-shadow: 4px 4px 0 #c6d6ea;
+}
+
+.civic-guide-callout,
+.civic-candidates,
+.civic-propositions {
+  color: var(--deep-blue);
+}
+
+.civic-ballot-preview > summary {
+  border-color: #a1bbdc;
+  border-inline-color: var(--blue);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--deep-blue);
+  box-shadow: 4px 4px 0 #c6d6ea;
+}
+
+.civic-ballot-preview > summary:hover {
+  box-shadow: 5px 5px 0 #a1bbdc;
+}
+
+.civic-voted-sticker:not([hidden]) {
+  border-color: var(--blue);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--deep-blue);
+  box-shadow: 0 0.15rem 0 var(--deep-blue);
+}
+
+.civic-candidates li:nth-child(odd),
+.civic-propositions tbody tr:nth-child(odd),
+.civic-propositions thead {
+  background: #eaf1fb;
+}
+
+.civic-candidates li,
+.civic-propositions th,
+.civic-propositions td {
+  border-color: #a1bbdc;
+}
+
+.civic-paper,
+.civic-vote-form .civic-ballot {
+  border-color: #a1bbdc;
+  background-color: var(--paper);
+  box-shadow: 4px 4px 0 #c6d6ea;
+}
+
+.civic-ballot fieldset label {
+  border-color: #a1bbdc;
+}
+
+.civic-ballot fieldset label:nth-of-type(odd) {
+  background: #eaf1fb;
+}
+
+.civic-ballot input[type="checkbox"] {
+  accent-color: var(--blue);
+}
+
+.civic-action input[type="text"],
+.civic-action textarea {
+  border-color: #a1bbdc;
+  background: var(--paper);
+}
+
+.civic-video-headline {
+  background: var(--deep-blue);
+}
+
+.civic-fellowship {
+  border-color: #a1bbdc;
+  box-shadow: 4px 4px 0 #c6d6ea;
+}
+
+.civic-mailbox .civic-mailbox-flag {
+  border-color: var(--deep-blue);
+  background: var(--blue);
+}
+
+.civic-mail .civic-placard {
+  border-color: var(--paper);
+  background: var(--deep-blue);
+  color: var(--paper);
+  box-shadow: 4px 4px var(--blue);
+}

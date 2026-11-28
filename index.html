@@ -3,174 +3,112 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Melinda Upcycles</title>
-    <meta
-      name="description"
-      content="Custom upcycled clothing and patchwork pieces by Melinda Upcycles."
-    >
+    <title>About Me | Melinda Lu</title>
+    <meta name="description" content="Melinda Lu is a legal and political researcher committed to civil rights and antidiscrimination policies.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    >
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Mono:wght@500&family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Gilda+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="in-action.css">
+    <link rel="stylesheet" href="about.css">
   </head>
-  <body>
-    <header class="site-header" aria-label="Main navigation">
-      <a class="brand-mark" href="#top" aria-label="Melinda Upcycles home">
-        <img class="brand-logo" src="img/logo.png" alt="">
-        Melinda Upcycles
-      </a>
-      <nav class="nav-links">
-        <a href="#gallery">Gallery</a>
-        <a href="#custom">Customs</a>
-        <a href="#order">Order</a>
+  <body class="personal-page action-landing-page about-page">
+    <header class="site-header">
+      <a class="brand-mark" href="index.html">Melinda Lu</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">About Me</a>
+        <a href="research.html">Research</a>
+        <a href="in-action.html">In Action</a>
+        <a href="beyond-work.html">Beyond Work</a>
       </nav>
     </header>
 
-    <main id="top">
-      <section class="hero section-band">
-        <div class="hero-copy">
-          <p class="eyebrow">Patchwork clothes, reworked flips, custom pieces</p>
-          <h1>One-of-one upcycled clothing stitched with color.</h1>
-          <p class="hero-text">
-            Shop fruit patches, starry tanks, cozy tees, and handmade patchwork
-            pieces. Pick a design, request your own twist, and Melinda will turn
-            secondhand staples into something special.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#order">Place an Order</a>
-            <a class="button secondary" href="https://www.instagram.com/melindaupcycles/" target="_blank" rel="noreferrer">
-              @melindaupcycles
-            </a>
+    <main class="action-landing about-landing">
+      <header class="about-hero" aria-labelledby="about-title">
+        <div class="about-hero-copy">
+          <div class="about-title-card">
+            <h1 id="about-title">Hi, I’m <span>Melinda!</span></h1>
+            <p class="about-tagline">I Find Meaning in Understanding Things Bigger than Myself</p>
+            <p class="about-bio">I’m a legal and political researcher committed to advancing civil rights and antidiscrimination policies. My work focuses on the <strong>intersection of law and identity</strong>; I am passionate about how empirical data can inform meaningful political change.</p>
+            <div class="about-links" aria-label="Contact and profile links">
+              <a href="https://www.linkedin.com/in/melindaalu28" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a href="mailto:melindaalu@berkeley.edu">Email <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="about-disciplines">
+            <p class="about-intersection">Intersecting Personalities</p>
+            <div class="about-venn" role="img" aria-label="The Researcher: curiosity and investigation. The Creative: imagination and expression. The Competitor: discipline and drive. Researcher and Creative overlap in perspective; Researcher and Competitor in precision; Creative and Competitor in experimentation. At the center: me and purpose.">
+              <div class="about-venn-circle about-venn-researcher"></div>
+              <div class="about-venn-circle about-venn-creative"></div>
+              <div class="about-venn-circle about-venn-competitor"></div>
+              <div class="about-venn-label about-venn-label--researcher"><strong>The Researcher</strong><span>Curiosity<br>Investigation</span></div>
+              <div class="about-venn-label about-venn-label--creative"><strong>The Creative</strong><span>Imagination<br>Expression</span></div>
+              <div class="about-venn-label about-venn-label--competitor"><strong>The Competitor</strong><span>Discipline · Drive</span></div>
+              <div class="about-venn-label about-venn-label--perspective">Perspective</div>
+              <div class="about-venn-label about-venn-label--precision">Precision</div>
+              <div class="about-venn-label about-venn-label--experimentation">Experimentation</div>
+              <div class="about-venn-label about-venn-label--center"><strong>Me</strong><span>Purpose</span></div>
+            </div>
+            <p>How my Brain Works</p>
           </div>
         </div>
-        <div class="hero-media" aria-label="Featured upcycled lemon shirt">
-          <img src="img/img1.png" alt="Model wearing a white tee with fruit patchwork by Melinda Upcycles">
-          <div class="patch-label">Custom fruit tee</div>
+        <div class="about-portrait-group">
+          <figure class="about-portrait">
+            <div class="about-portrait-crop">
+              <img src="img/melinda-about.jpg" alt="Melinda standing on a city street in front of brick buildings" width="768" height="1024">
+            </div>
+          </figure>
+          <blockquote class="about-principle">
+            <p>Research should not exist in isolation, but serve as a foundation for <span>action.</span></p>
+          </blockquote>
+          <aside class="about-note" aria-labelledby="about-note-title">
+            <h2 id="about-note-title">Niche Facts to Ask Me About:</h2>
+            <ul>
+              <li>Wrote a letter to Obama in fourth grade</li>
+              <li>Built a fully functional sewer system in Minecraft</li>
+              <li>Sewed my own prom dress</li>
+              <li>Played on a competitive ping pong team</li>
+              <li>Raised two guinea pigs at my Chinese school</li>
+              <li>Dungeon Master in Dungeons &amp; Dragons</li>
+              <li>Slept through a 4.3 magnitude earthquake</li>
+            </ul>
+          </aside>
         </div>
-      </section>
+      </header>
 
-      <section class="intro-strip" aria-label="Shop highlights">
-        <span>Reworked clothing</span>
-        <span>Patchwork details</span>
-        <span>Custom sizing</span>
-        <span>Venmo payment</span>
-      </section>
-
-      <section class="gallery-section" id="gallery">
-        <div class="section-heading">
-          <p class="eyebrow">Recent work</p>
-          <h2>Pick a design as-is or use it as inspiration.</h2>
+      <section class="about-section what-i-do" aria-labelledby="what-i-do-title">
+        <div class="about-section-heading">
+          <p class="about-eyebrow">Explore my work</p>
+          <h2 id="what-i-do-title">What I Do</h2>
         </div>
-
-        <div class="gallery-grid">
-          <article class="item-card tall">
-            <img src="img/Screenshot 2026-05-15 at 7.00.47 PM.png" alt="Red tank and tee with star patchwork designs">
-            <div>
-              <h3>Star patch set</h3>
-              <p>Order the listed item or ask for stars on a different base.</p>
-            </div>
-          </article>
-          <article class="item-card">
-            <img src="img/Screenshot 2026-05-15 at 7.05.18 PM.png" alt="Patchwork tote bag with yellow, blue, and floral fabrics">
-            <div>
-              <h3>Patchwork tote</h3>
-              <p>Quilt-inspired panels made from mixed fabrics.</p>
-            </div>
-          </article>
-          <article class="item-card">
-            <img src="img/Screenshot 2026-05-15 at 7.02.57 PM.png" alt="Upcycled clothing design by Melinda Upcycles">
-            <div>
-              <h3>Rework flip</h3>
-              <p>Bring a saved post name into the order form.</p>
-            </div>
-          </article>
-          <article class="item-card">
-            <img src="img/Screenshot 2026-05-15 at 7.03.12 PM.png" alt="Upcycled patchwork clothing design">
-            <div>
-              <h3>Patch detail</h3>
-              <p>Swap colors, fabrics, or clothing style.</p>
-            </div>
-          </article>
-          <article class="item-card tall">
-            <img src="img/Screenshot 2026-05-15 at 7.04.29 PM.png" alt="Upcycled custom clothing photographed for Melinda Upcycles">
-            <div>
-              <h3>Custom piece</h3>
-              <p>Baby tees, tanks, tees, and other one-off requests.</p>
-            </div>
-          </article>
-          <article class="item-card">
-            <img src="img/Screenshot 2026-05-15 at 7.01.39 PM.png" alt="Colorful Melinda Upcycles clothing design">
-            <div>
-              <h3>Color play</h3>
-              <p>Bright, playful designs made to feel personal.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="custom-section section-band" id="custom">
-        <div class="section-heading">
-          <p class="eyebrow">How customs work</p>
-          <h2>Choose the base, choose the vibe, send the details.</h2>
-        </div>
-        <div class="process-grid">
-          <article>
-            <span class="step-number">01</span>
-            <h3>Find the design name</h3>
-            <p>Use the name listed on the item or describe the post that inspired your order.</p>
-          </article>
-          <article>
-            <span class="step-number">02</span>
-            <h3>Request changes</h3>
-            <p>Ask for a different color, fabric mix, or clothing style like a tank instead of a tee.</p>
-          </article>
-          <article>
-            <span class="step-number">03</span>
-            <h3>Share contact info</h3>
-            <p>Melinda will follow up about timing, pricing, payment, and shipping before making the piece.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="order-section" id="order">
-        <div class="order-intro">
-          <p class="eyebrow">Order form</p>
-          <h2>Start your custom order.</h2>
-          <p>
-            Fill out the Google Form with the design name, sizing, shipping
-            details, and any changes you want. Melinda will follow up about
-            timing, pricing, payment, and shipping.
-          </p>
-          <a
-            class="button secondary external-form-link"
-            href="https://docs.google.com/forms/d/e/1FAIpQLSd_TajrTkskWyVPr92_fwwdVXIuC5BaPI_NsI0eacnYeDd29A/viewform"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Open Form in New Tab
+        <nav class="about-work-links" aria-label="Explore my work">
+          <a href="research.html">
+            <svg viewBox="0 0 100 80" aria-hidden="true"><path d="M9 22 5 59l37 13 9-5 11 2 32-16-5-39-36 13-10-2Z"/><path d="M13 18 42 27l9 8 7-10 30-12 5 36-32 14-10 5-9-6-33-10Zm38 17v33M16 25l23 7m-24 0 24 7m-25 0 25 7m-26 0 26 7m23-22 21-8m-21 15 22-8m-22 15 23-8m-23 15 23-8"/></svg>
+            <span class="about-work-copy"><strong>Research <span aria-hidden="true">↗</span></strong><small>Read. Question. Return.</small></span>
           </a>
-        </div>
-
-        <div class="google-form-panel">
-          <iframe
-            src="https://docs.google.com/forms/d/e/1FAIpQLSd_TajrTkskWyVPr92_fwwdVXIuC5BaPI_NsI0eacnYeDd29A/viewform?embedded=true"
-            title="Melinda Upcycles order form"
-            loading="lazy"
-          >
-            Loading order form...
-          </iframe>
-        </div>
+          <a href="in-action.html">
+            <svg viewBox="0 0 100 80" aria-hidden="true">
+              <path d="M25 29 67 12v46L25 47ZM25 29h-7c-5 0-8 3-8 8v2c0 5 3 8 8 8h7Zm1 18 5 23 11-2-5-18"/>
+              <ellipse cx="67" cy="35" rx="8" ry="23"/>
+              <ellipse cx="68" cy="35" rx="4" ry="18"/>
+              <path d="M31 27v22M37 24v27M31 54l7-1M82 21l8-6m-7 20h11m-12 14 8 6"/>
+            </svg>
+            <span class="about-work-copy"><strong>In Action <span aria-hidden="true">↗</span></strong><small>Listen. Organize. Act.</small></span>
+          </a>
+          <a href="beyond-work.html">
+            <svg viewBox="0 0 100 80" aria-hidden="true"><path d="M8 52h49v8H8zM13 52V19h35c8 0 12 5 12 12v5H41V25H25v27m21-33v-7h9v7M16 25h5v20h-5m29-14h14M49 36v16m5-16v10M11 60v5h45v-5"/><path d="M58 67c-7-3-4-13 4-16 8-4 21-1 22 7 1 5-5 5-8 5-3 0-3 6-7 7-4 1-7-1-11-3Zm5-10h1m6-2h1m6 3h1m-13 4h1M78 48l10-17 3 2-9 17"/></svg>
+            <span class="about-work-copy"><strong>Beyond Work <span aria-hidden="true">↗</span></strong><small>Design. Explore. Change.</small></span>
+          </a>
+        </nav>
       </section>
+
     </main>
 
-    <footer class="site-footer">
-      <p>Melinda Upcycles</p>
-      <a href="https://www.instagram.com/melindaupcycles/" target="_blank" rel="noreferrer">
-        Instagram @melindaupcycles
-      </a>
-    </footer>
+    <script>
+      const shopSections = ['#gallery', '#custom', '#order'];
+      if (shopSections.includes(location.hash)) {
+        location.replace('melindaupcycles.html' + location.hash);
+      }
+    </script>
   </body>
 </html>

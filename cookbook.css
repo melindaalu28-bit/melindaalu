@@ -1,0 +1,233 @@
+.cookbook {
+  --cb-ink: #173b74;
+  margin: 32px 0 18px;
+  color: var(--cb-ink);
+  scroll-margin-top: 85px;
+}
+
+.cookbook [hidden] { display: none !important; }
+.cookbook button { font: inherit; cursor: pointer; }
+.cookbook button:focus-visible, .cookbook input:focus-visible, .cookbook-spread:focus-visible {
+  outline: 3px solid #2458a3;
+  outline-offset: 3px;
+}
+.beyond-work-page .portfolio-entry .cookbook p,
+.beyond-work-page .portfolio-entry .cookbook ul { color: inherit; }
+.beyond-work-page .portfolio-entry .cookbook-photo-caption,
+.beyond-work-page .portfolio-entry .cookbook-note { color: #41689b; }
+.beyond-work-page .portfolio-entry .cookbook-placeholder { color: #526a8f; }
+.beyond-work-page .portfolio-entry .cookbook-hint { color: #526a8f; }
+.cookbook-page-kicker {
+  margin: 0 0 18px;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.cookbook-closed { text-align: center; }
+.cookbook-cover {
+  position: relative;
+  display: flex;
+  width: min(100%, 365px);
+  min-height: 470px;
+  margin: 0 auto;
+  padding: 46px 32px 38px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border: 0;
+  border-radius: 5px 13px 13px 5px;
+  background: #2458a3;
+  color: #f7efd9;
+  box-shadow: inset 12px 0 0 rgba(19, 43, 80, .3), inset 16px 0 0 rgba(255,255,255,.07), 8px 11px 0 #d9cdb5, 13px 17px 24px rgba(55, 52, 37, .22);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.cookbook-cover::after {
+  position: absolute;
+  inset: 20px 19px 20px 29px;
+  border: 1px solid rgba(250,246,235,.35);
+  border-radius: 2px 6px 6px 2px;
+  content: "";
+  pointer-events: none;
+}
+.cookbook-cover:hover { transform: translateY(-4px) rotate(-1deg); }
+.cookbook-cover-edition, .cookbook-cover-bottom {
+  position: relative;
+  z-index: 1;
+  font-size: .68rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.cookbook-cover-title {
+  font-family: Georgia, serif;
+  font-size: clamp(3.8rem, 8vw, 5.4rem);
+  line-height: .9;
+}
+.cookbook-cover-title i { font-size: .52em; font-weight: 400; }
+.cookbook-cover-drawing { width: 180px; height: 110px; color: #e4d8ac; }
+.cookbook-cover-drawing svg { width: 100%; height: 100%; }
+.cookbook-photo-caption, .cookbook-note {
+  font-family: "Bradley Hand", "Segoe Print", "Comic Sans MS", cursive;
+  font-size: 1rem;
+  font-style: italic;
+}
+.cookbook-reader { max-width: 1050px; margin: 0 auto; }
+.cookbook-toolbar, .cookbook-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.cookbook-toolbar { flex-wrap: wrap; margin-bottom: 20px; }
+.cookbook-toolbar button, .cookbook-navigation button {
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: var(--cb-ink);
+  font-size: .76rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+.cookbook-navigation button:disabled { opacity: .4; cursor: default; }
+.cookbook-tabs { display: flex; gap: 5px; padding-left: 12px; }
+.cookbook-tab {
+  min-width: 0;
+  padding: 10px 18px 12px;
+  border: 0;
+  border-radius: 8px 8px 0 0;
+  color: #173b74;
+  font-size: .75rem !important;
+  font-weight: 700 !important;
+  background: #d3efff;
+}
+.cookbook-tab-lunch { background: #79b9de; }
+.cookbook-tab-dinner { background: #234b89; color: #fff; }
+.cookbook-tab-sweets { background: #b0b4e8; }
+.cookbook-tab[aria-current] { box-shadow: inset 0 -4px 0 currentColor; }
+.cookbook-contents {
+  padding: 24px clamp(20px, 4vw, 42px);
+  border: 1px solid #d5cbb4;
+  border-bottom: 0;
+  background: #f5eedb;
+}
+.cookbook-contents h4 {
+  margin: 0 0 18px;
+  font: 400 1.7rem Georgia, serif;
+}
+.cookbook-contents > div { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.cookbook-contents h5 {
+  margin: 0 0 8px;
+  font: italic 1rem Georgia, serif;
+}
+.cookbook-contents-group button {
+  display: block;
+  padding: 5px 0;
+  border: 0;
+  background: transparent;
+  color: var(--cb-ink);
+  text-align: left;
+  font-size: .78rem;
+  line-height: 1.4;
+}
+.cookbook-contents-group button:hover, .cookbook-contents-group button[aria-current] { text-decoration: underline; }
+.cookbook-spread {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  border: 1px solid #d0c4aa;
+  border-radius: 3px 8px 8px 3px;
+  box-shadow: 0 7px 0 #e1d8c3, 0 15px 25px rgba(74, 62, 42, .16);
+  touch-action: pan-y;
+}
+.cookbook-page {
+  position: relative;
+  min-width: 0;
+  min-height: 620px;
+  padding: clamp(26px, 4vw, 48px) clamp(24px, 4vw, 48px) 55px;
+  background-color: #fffcf4;
+  background-image: repeating-linear-gradient(115deg, transparent 0 4px, rgba(89, 73, 45, .012) 5px 6px);
+  animation: cookbook-page-in .3s ease both;
+}
+.cookbook-photo-page { box-shadow: inset -12px 0 18px -18px rgba(53, 44, 30, .65); }
+.cookbook-recipe-page { box-shadow: inset 15px 0 18px -18px rgba(53, 44, 30, .65); }
+.cookbook-photo {
+  position: relative;
+  width: 90%;
+  max-width: 350px;
+  margin: 25px auto 30px;
+  padding: 9px 9px 24px;
+  background: #fffdfa;
+  box-shadow: 1px 5px 15px rgba(74, 62, 42, .2);
+  transform: rotate(-2deg);
+}
+.cookbook-photo::before {
+  position: absolute;
+  z-index: 1;
+  top: -12px;
+  left: 36%;
+  width: 90px;
+  height: 27px;
+  background: rgba(224, 207, 151, .76);
+  content: "";
+  transform: rotate(4deg);
+}
+.cookbook-photo img, .cookbook-photo-missing {
+  width: 100%;
+  aspect-ratio: 1.08;
+  object-fit: cover;
+  background: #e9e3d3;
+}
+.cookbook-photo-missing {
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  color: #526a8f;
+  font: italic 1.1rem Georgia, serif;
+  text-align: center;
+}
+.cookbook-photo-caption { margin: 15px 0 22px; text-align: center; color: #41689b; }
+.cookbook-recipe-title, .cookbook-recipe-heading {
+  margin: 0;
+  font: 400 clamp(1.7rem, 3vw, 2.6rem)/1.07 Georgia, serif;
+}
+.cookbook-time { margin: 16px 0 0; font-size: .78rem; font-weight: 700; }
+.cookbook-note { color: #41689b; line-height: 1.5; }
+.cookbook-recipe-heading { margin-bottom: 28px; }
+.cookbook-section-heading {
+  margin: 26px 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #d8d1bd;
+  font: italic 1.18rem Georgia, serif;
+}
+.cookbook-placeholder { margin: 0; color: #526a8f; font: italic 1rem/1.6 Georgia, serif; }
+.cookbook-ingredients { margin: 0; padding: 0; line-height: 1.6; font-size: clamp(1.05rem, 1.5vw, 1.2rem); }
+.cookbook-ingredients { list-style: none; }
+.cookbook-ingredients li { margin: 9px 0; }
+.cookbook-ingredients label { display: flex; align-items: baseline; gap: 10px; cursor: pointer; }
+.cookbook-ingredients input { accent-color: #2458a3; flex: none; }
+.cookbook-ingredients input:checked + span { text-decoration: line-through; opacity: .6; }
+.cookbook-doodle { display: flex; align-items: center; gap: 12px; margin: 45px 0 0 auto; width: fit-content; color: #41689b; }
+.cookbook-doodle svg { width: 65px; height: 60px; transform: rotate(-12deg); }
+.cookbook-doodle span { font: italic .9rem "Bradley Hand", "Segoe Print", cursive; }
+.cookbook-page-number { position: absolute; bottom: 25px; right: 32px; font: italic .8rem Georgia, serif; color: #526a8f; }
+.cookbook-navigation { margin-top: 22px; }
+.cookbook-navigation span { font-size: .75rem; }
+.cookbook-hint { margin: 12px 0 0; color: #526a8f; font: italic .85rem Georgia, serif; text-align: center; }
+@keyframes cookbook-page-in { from { opacity: .65; transform: translateX(8px); } to { opacity: 1; transform: translateX(0); } }
+@media (max-width: 700px) {
+  .cookbook-cover { min-height: 420px; width: min(100%, 315px); }
+  .cookbook-toolbar { justify-content: space-between; }
+  .cookbook-tabs { gap: 3px; padding-left: 3px; }
+  .cookbook-tab { flex: 1; padding: 10px 5px; font-size: .68rem !important; }
+  .cookbook-contents > div { grid-template-columns: repeat(2, 1fr); }
+  .cookbook-spread { grid-template-columns: 1fr; }
+  .cookbook-page { min-height: 0; padding: 30px 27px 55px; }
+  .cookbook-photo-page { box-shadow: inset 0 -12px 18px -18px rgba(53, 44, 30, .65); }
+  .cookbook-ingredients-page { min-height: 360px; box-shadow: inset 0 15px 18px -18px rgba(53, 44, 30, .65); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cookbook-cover { transition: none; }
+  .cookbook-cover:hover { transform: none; }
+  .cookbook-page { animation: none; }
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Research by Melinda Lu: social science data and literature to look closer.">
+    <title>Research | Melinda Lu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="research.css">
+    <script src="research.js" defer></script>
+  </head>
+  <body class="personal-page research-zine-body">
+    <header class="site-header">
+      <a class="brand-mark" href="index.html">Melinda Lu</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">About Me</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="in-action.html">In Action</a>
+        <a href="beyond-work.html">Beyond Work</a>
+      </nav>
+    </header>
+
+    <main class="personal-main research-zine-page">
+      <section class="zine-home" id="zine-home" aria-labelledby="zine-title">
+        <header class="zine-masthead">
+          <div class="zine-masthead-copy">
+            <div class="zine-heading-group">
+              <h1 id="zine-title">Research</h1>
+              <h2 class="zine-subtitle">The Questions I Ask.</h2>
+            </div>
+            <div class="zine-home-intro">
+              <p>Social Science Data &amp; Literature to Look Closer.</p>
+              <div class="zine-marginalia" aria-hidden="true">
+                <span class="hand-note">read / question / return</span>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="zine-covers" aria-label="Choose a research volume">
+          <button class="zine-cover zine-cover--people" type="button" data-open-volume="0" aria-label="Open Volume 01: Who Gets to Be Represented? Political and Social Research">
+            <span class="cover-issue">Vol. 01 <i>—</i> Political &amp; Social Research</span>
+            <span class="cover-photo-wrap" aria-hidden="true">
+              <img src="img/voting-ballot.png" alt="" width="500" height="462">
+              <span class="cover-photo-stamp">POWER<br>TO THE<br>PEOPLE</span>
+            </span>
+            <span class="cover-title">Who gets<br>to be<br><em>represented?</em></span>
+            <span class="cover-summary">AANHPI identity / political behavior / civic participation / institutional representation</span>
+            <span class="cover-bottom"><span>Open the issue <b aria-hidden="true">↗</b></span></span>
+            <span class="cover-edge" aria-hidden="true"></span>
+          </button>
+
+          <button class="zine-cover zine-cover--law" type="button" data-open-volume="1" aria-label="Open Volume 02: Who Does the Law Protect? Legal and Policy Research">
+            <span class="cover-issue">Vol. 02 <i>—</i> Legal &amp; Policy Research</span>
+            <span class="cover-photo-wrap" aria-hidden="true">
+              <img src="img/capitol-building.png" alt="" width="472" height="468">
+              <span class="cover-photo-stamp">CASE<br>FILE<br>OPEN</span>
+            </span>
+            <span class="cover-title">Who does<br>the law<br><em>protect?</em></span>
+            <span class="cover-summary">Civil rights / antidiscrimination / institutional accountability / legislative frameworks</span>
+            <span class="cover-bottom"><span>Open the issue <b aria-hidden="true">↗</b></span></span>
+            <span class="cover-edge" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <footer class="research-landing-footer">
+          <a href="in-action.html">But what good is research if it's not driving action? <span aria-hidden="true">↗</span></a>
+        </footer>
+      </section>
+
+      <section class="zine-reader" id="zine-reader" aria-labelledby="reader-title" hidden>
+        <div class="reader-toolbar">
+          <button class="reader-return" type="button" data-return-home><span aria-hidden="true">←</span> All volumes</button>
+          <p class="reader-volume-label" id="reader-volume-label"></p>
+          <p class="reader-gesture-hint">Swipe / drag / trackpad <span aria-hidden="true">↔</span></p>
+        </div>
+        <div class="reader-title-row">
+          <h2 id="reader-title"></h2>
+          <p class="reader-deck"></p>
+        </div>
+        <nav class="zine-toc" id="zine-toc" aria-label="Table of contents"></nav>
+        <div class="reader-progress" aria-label="Reading progress">
+          <div class="reader-progress-track"><span id="reader-progress-fill"></span></div>
+          <span class="reader-page-count" id="reader-page-count" aria-live="polite"></span>
+        </div>
+        <div class="zine-booklet" id="zine-booklet" tabindex="0" aria-label="Research booklet pages. Use left and right arrow keys to browse."></div>
+        <p class="reader-bottom-note">Endnotes, source links &amp; project details live on each page.</p>
+      </section>
+
+      <dialog class="artifact-dialog" id="artifact-dialog" aria-label="Expanded research artifact">
+        <form method="dialog" class="artifact-dialog-tools">
+          <p id="artifact-dialog-caption"></p>
+          <button type="submit" aria-label="Close expanded artifact">Close <span aria-hidden="true">×</span></button>
+        </form>
+        <div class="artifact-dialog-content" id="artifact-dialog-content"></div>
+      </dialog>
+    </main>
+
+  </body>
+</html>
