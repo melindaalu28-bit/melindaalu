@@ -211,6 +211,7 @@ const visitedPlaces = [
       },
     ],
   },
+  { name: 'Osaka, Japan', coordinates: [34.6937, 135.5023] },
   { name: 'Kyoto, Japan', coordinates: [35.0116, 135.7681] },
   { name: 'Sapporo, Japan', coordinates: [43.0618, 141.3545] },
   {
