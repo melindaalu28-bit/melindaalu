@@ -36,6 +36,7 @@ const visitedPlaces = [
   { name: 'Phoenix, Arizona', coordinates: [33.4484, -112.074] },
   { name: 'Denver, Colorado', coordinates: [39.7392, -104.9903] },
   { name: 'Dallas, Texas', coordinates: [32.7767, -96.797] },
+  { name: 'Chicago, Illinois', coordinates: [41.8781, -87.6298] },
   {
     name: 'St. Paul, Minnesota',
     coordinates: [44.9537, -93.09],
@@ -98,6 +99,7 @@ const visitedPlaces = [
       },
     ],
   },
+  { name: 'Arlington, Virginia', coordinates: [38.8816, -77.091] },
   {
     name: 'Washington, D.C.',
     coordinates: [38.9072, -77.0369],
@@ -122,6 +124,7 @@ const visitedPlaces = [
       },
     ],
   },
+  { name: 'Philadelphia, Pennsylvania', coordinates: [39.9526, -75.1652] },
   { name: 'Boston, Massachusetts', coordinates: [42.3601, -71.0589] },
   {
     name: 'New York, New York',
